@@ -1,0 +1,113 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+
+.about-us {
+  width: 80%;
+  margin: 0 auto;
+  font-family: "Poppins", sans-serif;
+  
+}
+
+.about-us h2,
+.about-us h3 {
+  color: #444;
+}
+
+.about-us p {
+  color: #777;
+}
+
+
+
+.feature{
+  border-radius: 20px;
+  margin-bottom: 10px;
+  background-color: white;
+  padding: 15px;
+}
+.our-mission{
+    padding-left: 600px;
+    margin-top: -250px;
+    font-size: larger;
+    text-shadow: #333;
+    text-overflow: initial;
+    font-family: "Poppins", sans-serif;
+}
+.image2{
+  padding-top: 100px;
+  float: none;
+}
+
+
+.our-history{
+    padding-left: 600px;
+    margin-top: -250px;
+    font-size: larger;
+    text-shadow: #333;
+    text-overflow: initial;
+    font-family: "Poppins", sans-serif;
+
+}
+.our-team{
+    padding-left: 600px;
+    margin-top: -250px;
+    font-size: larger;
+    text-shadow: #333;
+    text-overflow: initial;
+    font-family: "Poppins", sans-serif;
+}
+.our-services{
+  padding-left: 600px;
+    margin-top: -250px;
+    font-size: larger;
+    text-shadow: #333;
+    text-overflow: initial;
+    font-family: "Poppins", sans-serif;
+}
+.our-values{
+  padding-left: 600px;
+    margin-top: -250px;
+    font-size: larger;
+    text-shadow: #333;
+    text-overflow: initial;
+    font-family: "Poppins", sans-serif;
+}
+.our-quality{
+  padding-left: 600px;
+    margin-top: -250px;
+    font-size: larger;
+    text-shadow: #333;
+    text-overflow: initial;
+    font-family: "Poppins", sans-serif;
+}
+.our-community{
+  padding-left: 600px;
+    margin-top: -500px;
+    margin-bottom: 100px;
+    font-size: larger;
+    text-shadow: #333;
+    text-overflow: initial;
+    font-family: "Poppins", sans-serif;
+}
+.image3{
+  padding-top: 50px;
+  margin-bottom: 250px;
+}
+
+.border-black {
+  border-color: black;
+}
+
+.text{
+  font-family: "Poppins", sans-serif;
+}
+.image-locate{
+  margin-left: 200px;
+}
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  text-decoration: none;
+  list-style: none;
+}
